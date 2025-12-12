@@ -1,0 +1,1 @@
+# Global-Intellectual-Property-Intelligence-Platform-milestone1
